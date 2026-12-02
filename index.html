@@ -1,41 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
+    <meta name="theme-color" content="#101a35">
+    <title>Login de teste</title>
     <link rel="stylesheet" href="index.css">
 </head>
 
 <body>
-    <center>
-    <div id="div1">
-       
-           
+    <main class="page-shell">
+        <section class="login-card" aria-labelledby="page-title">
+            <p class="eyebrow">AMBIENTE DE TESTE</p>
+            <h1 id="page-title">Login funcional</h1>
+            <p class="intro">Entre com seu usuário e senha cadastrados para testar o acesso ao sistema.</p>
 
-                <form action="login.php" method="post">
-
-
-                    <h1>Login</h1>
+            <form action="login.php" method="post" class="login-form">
+                <div class="field">
+                    <label for="usuario">Usuário</label>
+                    <input type="text" id="usuario" name="usuario" placeholder="Digite seu usuário"
+                        autocomplete="username" required>
                 </div>
-                <br>
-                <br>
-                <div id="div2">
-                    <br>
-                    <label>Login</label>
-                    <input type="text" name="usuario" required>
-                    <br>
-                    <br>
-                    <label>Senha</label>
-                    <input type="password" name="senha" required>
-                    <br>
-                    <br>
-                    <button type="submit"> Login</button>
 
-                    </from>
+                <div class="field">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" name="senha" placeholder="Digite sua senha"
+                        autocomplete="current-password" required>
                 </div>
-    </center>
+
+                <button type="submit">Entrar no teste <span aria-hidden="true">→</span></button>
+            </form>
+
+            <p class="card-footnote">Projeto demonstrativo · O acesso é validado pelo banco de dados.</p>
+        </section>
+    </main>
 </body>
 
 </html>
